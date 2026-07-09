@@ -1,0 +1,21 @@
+# Local model binaries are published as GitHub Release assets, not committed.
+*.onnx
+*.ort
+*.tflite
+*.gguf
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.zip
+*.tar
+*.tar.gz
+
+# Download and export scratch space.
+/downloads/
+/dist/
+/tmp/
+
+# Local IDE files.
+.idea/
+.DS_Store

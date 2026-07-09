@@ -1,0 +1,68 @@
+{
+  "id": "sherpa-sense-voice-int8-2024-07-17",
+  "status": "prepared",
+  "engine": "sherpa_onnx",
+  "enginePackage": "sherpa_onnx",
+  "modelFamily": "SenseVoice",
+  "quantization": "int8",
+  "upstreamModel": {
+    "name": "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17",
+    "baseModel": "SenseVoiceSmall",
+    "sourceProject": "FunAudioLLM/SenseVoice",
+    "runtimeProject": "k2-fsa/sherpa-onnx",
+    "downloadUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2",
+    "archiveSha256": "7d1efa2138a65b0b488df37f8b89e3d91a60676e416f515b952358d83dfd347e",
+    "archiveBytes": 163002883
+  },
+  "languages": [
+    {
+      "code": "ko",
+      "name": "Korean",
+      "appDefault": true
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "appDefault": false
+    }
+  ],
+  "requiredFiles": [
+    {
+      "name": "model.onnx",
+      "upstreamName": "model.int8.onnx",
+      "releaseAsset": true,
+      "sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+      "bytes": 239233841
+    },
+    {
+      "name": "tokens.txt",
+      "releaseAsset": true,
+      "sha256": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
+      "bytes": 315894
+    }
+  ],
+  "includedAttributionFiles": [
+    {
+      "name": "LICENSE.upstream",
+      "sha256": "221c6df10b0931a5629adad671ea48fb7747e034c414b6d2bfa275bc3dd4ea17",
+      "bytes": 71
+    },
+    {
+      "name": "README.upstream.md",
+      "sha256": "763991a00edaea534ab36bf1b7cf89e61e911666dcfabbba71f91f9f7c593a63",
+      "bytes": 104
+    }
+  ],
+  "license": {
+    "modelWeights": "FunASR Model Open Source License Agreement 1.1",
+    "runtime": "Apache-2.0",
+    "notes": "Keep upstream source and model name attribution with redistributed assets."
+  },
+  "compatibleApps": {
+    "sorishelf-android": ">=0.1.0"
+  },
+  "release": {
+    "tag": "sherpa-sense-voice-int8-2024-07-17",
+    "baseUrl": "https://github.com/moagalstudio/sorishelf-models/releases/download/sherpa-sense-voice-int8-2024-07-17"
+  }
+}
