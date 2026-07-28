@@ -1,0 +1,4 @@
+# Fill after placing real Whisper small files in dist/sherpa-whisper-small-int8
+# Generate with:
+# cd dist/sherpa-whisper-small-int8
+# shasum -a 256 encoder.int8.onnx decoder.int8.onnx tokens.txt manifest.json > SHA256SUMS

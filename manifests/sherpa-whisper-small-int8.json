@@ -1,0 +1,79 @@
+{
+  "id": "sherpa-whisper-small-int8",
+  "status": "prepared",
+  "engine": "sherpa_onnx",
+  "enginePackage": "sherpa_onnx",
+  "modelFamily": "Whisper",
+  "modelSize": "small",
+  "quantization": "int8",
+  "upstreamModel": {
+    "name": "sherpa-onnx-whisper-small",
+    "baseModel": "openai/whisper-small",
+    "sourceProject": "OpenAI Whisper",
+    "runtimeProject": "k2-fsa/sherpa-onnx",
+    "downloadUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models",
+    "archiveSha256": "TODO",
+    "archiveBytes": 0
+  },
+  "languages": [
+    {
+      "code": "auto",
+      "name": "Automatic language detection",
+      "appDefault": true
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "appDefault": false
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "appDefault": false
+    }
+  ],
+  "requiredFiles": [
+    {
+      "name": "encoder.int8.onnx",
+      "releaseAsset": true,
+      "sha256": "TODO",
+      "bytes": 0
+    },
+    {
+      "name": "decoder.int8.onnx",
+      "releaseAsset": true,
+      "sha256": "TODO",
+      "bytes": 0
+    },
+    {
+      "name": "tokens.txt",
+      "releaseAsset": true,
+      "sha256": "TODO",
+      "bytes": 0
+    }
+  ],
+  "includedAttributionFiles": [
+    {
+      "name": "LICENSE.upstream",
+      "sha256": "TODO",
+      "bytes": 0
+    },
+    {
+      "name": "README.upstream.md",
+      "sha256": "TODO",
+      "bytes": 0
+    }
+  ],
+  "license": {
+    "modelWeights": "See upstream Whisper model license",
+    "runtime": "Apache-2.0",
+    "notes": "Keep upstream source and model name attribution with redistributed assets. Replace TODO values before publishing production release assets."
+  },
+  "compatibleApps": {
+    "sorishelf-android": ">=0.1.0"
+  },
+  "release": {
+    "tag": "sherpa-whisper-small-int8",
+    "baseUrl": "https://github.com/moagalstudio/sorishelf-models/releases/download/sherpa-whisper-small-int8"
+  }
+}
